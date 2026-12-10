@@ -6,7 +6,7 @@ A co-op open-world RPG map for **Warcraft III: Reforged**, for 1-4 players. You 
 
 **[Download the newest Alpha (TBS_ORPG_Alpha.w3x)](https://github.com/MadMelo26/the-borrowed-star-orpg/raw/main/TBS_ORPG_Alpha.w3x)**
 
-Current version: **0.16.104**. This link always gives the newest Alpha.
+Current version: **0.16.105**. This link always gives the newest Alpha.
 
 ## Install
 
