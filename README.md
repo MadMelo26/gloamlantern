@@ -8,7 +8,7 @@ A co-op open-world RPG map for **Warcraft III: Reforged**, for 1-4 players. You 
 
 **[Download the newest Alpha (GloamLantern_Alpha.w3x)](https://github.com/MadMelo26/gloamlantern/raw/main/GloamLantern_Alpha.w3x)**
 
-Current version: **0.16.123**. This link always gives the newest Alpha.
+Current version: **0.16.124**. This link always gives the newest Alpha.
 
 ## Install
 
