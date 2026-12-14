@@ -20,7 +20,7 @@ A boss marks the ground under your feet. Dodge clear, turn, aim your next skill.
 
 [SIZE=5][B][COLOR=#EBC779]60 unique heroes. Start with the left-click.[/COLOR][/B][/SIZE]
 Call a new hero and try their basic attack. Each of the [B]60 heroes[/B] has their own left-click and their own resource, so no two feel the same. Build a trio across three roles, [B]Tank, Healer and Damage[/B], then find your favourite combination. Gear comes in role wardrobes with sets and rolls, and every hero has Mastery to grow. Heroes come from in-game Calls and story Contracts, with no real money involved.
-[I]Coming soon: skill trees, for even more ways to build.[/I]
+Every hero also grows [B]their own skill trees[/B]: spend Mastery points on branches built from that hero's own skills, so two players can take the same hero in different directions.
 
 [CENTER][IMG]https://raw.githubusercontent.com/MadMelo26/gloamlantern/claude/hive-page-images/hive/heroes.jpg[/IMG][/CENTER]
 
@@ -39,7 +39,7 @@ Calls, Bag, Heroes, Party, Journal, Crafts, Stats and a world map, all hand-buil
 [IMG]https://raw.githubusercontent.com/MadMelo26/gloamlantern/claude/hive-page-images/hive/ui_stats.jpg[/IMG][/CENTER]
 
 [SIZE=5][B][COLOR=#EBC779]Read the boss. Watch your feet.[/COLOR][/B][/SIZE]
-World bosses fight in phases with big readable telegraphs, and hunts bring them back for loot. Below the world, the [B]Dive[/B] drops you into dungeons with a Job: [B]Slay, Defend, Break, Carry or Hunt[/B]. The Unburied, the Snuffers and the Brood wait on the way down, and at the bottom each boss has a lair of its own.
+World bosses fight in phases with big readable telegraphs, and hunts bring them back for loot. Below the world, the [B]Dive[/B] drops you into dungeons with a Job: [B]Slay, Defend, Break, Carry or Hunt[/B]. The Unburied, the Snuffers and the Brood wait on the way down, and at the bottom each boss has a lair of its own. Dungeons in this Alpha include the Undercroft Dive, the Rootway and the Sunken Quarry.
 
 [CENTER][IMG]https://raw.githubusercontent.com/MadMelo26/gloamlantern/claude/hive-page-images/hive/nest.jpg[/IMG]
 [IMG]https://raw.githubusercontent.com/MadMelo26/gloamlantern/claude/hive-page-images/hive/chapel.jpg[/IMG]
@@ -57,7 +57,7 @@ Nine hundred winters ago, the land borrowed a star's fire and promised to carry 
 [SIZE=5][B][COLOR=#EBC779]Light your first Wayfire[/COLOR][/B][/SIZE]
 Download the map, place it in your Warcraft III Maps folder and host a Custom Game. [B]Reforged DE is recommended[/B] (in SD graphics some models may not show). Progress saves per account.
 
-This is an [B]early public alpha[/B]: parts of it have had little testing, so expect bugs and balance changes. If a boss tell catches you out, we'd love to hear what you saw just before it hit.
+This is [B]GloamLantern Alpha 0.16.194[/B], an early public alpha: parts of it have had little testing, so expect bugs and balance changes. If a boss tell catches you out, we'd love to hear what you saw just before it hit.
 
 [CENTER][B]Use the Download button on this page to play.[/B]
 [SIZE=4][B][URL=https://discord.gg/k5d9TCCxt]Join the GloamLantern Discord[/URL][/B][/SIZE]
