@@ -1,6 +1,6 @@
 # GloamLantern (Alpha)
 
-A co-op open-world RPG map for **Warcraft III: Reforged**, for 1-4 players. You lead a trio of heroes, light the Wayfires, and clear the dungeons of Lanternrest Vale and Thornwick Wood.
+A co-op open-world RPG map for **Warcraft III: Reforged**, for 1-8 players. Collect heroes, light the Wayfires across five regions, and dive into the Undercroft, the Rootway and the Sunken Quarry.
 
 *(Formerly "The Borrowed Star ORPG". Your saved account carries over.)*
 
@@ -8,7 +8,7 @@ A co-op open-world RPG map for **Warcraft III: Reforged**, for 1-4 players. You 
 
 **[Download the newest Alpha (GloamLantern_Alpha.w3x)](https://github.com/MadMelo26/gloamlantern/raw/main/GloamLantern_Alpha.w3x)**
 
-Current version: **0.16.127**. This link always gives the newest Alpha.
+Current version: **0.16.194**. This link always gives the newest Alpha.
 
 ## Install
 
@@ -16,10 +16,10 @@ Current version: **0.16.127**. This link always gives the newest Alpha.
 2. Start Warcraft III, then go to **Custom Games > Create Game** and pick **GloamLantern Alpha**.
 3. Type `-help` in game for the commands.
 
-Built for **Reforged (DE)** graphics. In SD (Classic) graphics some models won't be visible.
+Works in Classic (SD) and Reforged graphics.
 
 ## Community
 
-Patch notes, bug reports and parties: **[discord.gg/SduThrRJw9](https://discord.gg/SduThrRJw9)**
+Patch notes, bug reports and parties: **[discord.gg/k5d9TCCxt](https://discord.gg/k5d9TCCxt)**
 
 Made by MadMelo.
