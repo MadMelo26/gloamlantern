@@ -19,10 +19,24 @@ A boss marks the ground under your feet. Dodge clear, turn, aim your next skill.
 [I]The glowing ground shows where the next hit lands.[/I][/CENTER]
 
 [SIZE=5][B][COLOR=#EBC779]60 unique heroes. Start with the left-click.[/COLOR][/B][/SIZE]
-Call a new hero and try their basic attack. Each of the [B]60 heroes[/B] has their own left-click and their own resource, so no two feel the same. Build a trio across four roles, [B]Tank, Healer, Support and Damage[/B], then find your favourite combination. Gear comes in role wardrobes with sets and rolls, and every hero has Mastery to grow. Heroes come from in-game Calls and story Contracts, with no real money involved.
+Call a new hero and try their basic attack. Each of the [B]60 heroes[/B] has their own left-click and their own resource, so no two feel the same. Build a trio across three roles, [B]Tank, Healer and Damage[/B], then find your favourite combination. Gear comes in role wardrobes with sets and rolls, and every hero has Mastery to grow. Heroes come from in-game Calls and story Contracts, with no real money involved.
 [I]Coming soon: skill trees, for even more ways to build.[/I]
 
 [CENTER][IMG]https://raw.githubusercontent.com/MadMelo26/gloamlantern/claude/hive-page-images/hive/heroes.jpg[/IMG][/CENTER]
+
+[SIZE=5][B][COLOR=#EBC779]A real world to cross[/COLOR][/B][/SIZE]
+Open the world map, pick a lit Wayfire or a town, and you are there. [B]Travel by teleporting between map nodes[/B] is something you rarely see in a Warcraft III map, and it makes a connected open world of towns, camps, quests and regions practical to explore.
+
+[CENTER][IMG]https://raw.githubusercontent.com/MadMelo26/gloamlantern/claude/hive-page-images/hive/world_terrain.jpg[/IMG][/CENTER]
+
+[SIZE=5][B][COLOR=#EBC779]Gather it, craft it, level it[/COLOR][/B][/SIZE]
+Gather ore, herbs and fish at living spots out in the world, then master crafts like Smithing, Outfitting, Alchemy and Cooking and [B]level them up[/B] (levels 1 to 10) to make better gear, draughts and food buffs.
+
+[SIZE=5][B][COLOR=#EBC779]A UI built for the job[/COLOR][/B][/SIZE]
+Calls, Bag, Heroes, Party, Journal, Crafts, Stats and a world map, all hand-built, all with sound.
+
+[CENTER][IMG]https://raw.githubusercontent.com/MadMelo26/gloamlantern/claude/hive-page-images/hive/ui_calls.jpg[/IMG]
+[IMG]https://raw.githubusercontent.com/MadMelo26/gloamlantern/claude/hive-page-images/hive/ui_stats.jpg[/IMG][/CENTER]
 
 [SIZE=5][B][COLOR=#EBC779]Read the boss. Watch your feet.[/COLOR][/B][/SIZE]
 World bosses fight in phases with big readable telegraphs, and hunts bring them back for loot. Below the world, the [B]Dive[/B] drops you into dungeons with a Job: [B]Slay, Defend, Break, Carry or Hunt[/B]. The Unburied, the Snuffers and the Brood wait on the way down, and at the bottom each boss has a lair of its own.
