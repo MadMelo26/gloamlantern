@@ -1,0 +1,52 @@
+[CENTER][IMG]https://raw.githubusercontent.com/MadMelo26/gloamlantern/claude/hive-page-images/hive/banner.jpg[/IMG]
+
+[SIZE=6][B][COLOR=#EBC779]You launched Warcraft III. Now dodge the boss and press 1.[/COLOR][/B][/SIZE]
+[SIZE=4][B]GloamLantern[/B] • a Warcraft III map that doesn't play like a Warcraft III map[/SIZE]
+[I]Open-world action RPG • 1–8 players • Public Alpha[/I]
+
+[B]Use the Download button on this page to play.[/B]
+[URL=https://discord.gg/k5d9TCCxt]Find a party on Discord[/URL][/CENTER]
+
+[HR][/HR]
+
+[SIZE=5][B][COLOR=#EBC779]Not your usual right-click-and-wait[/COLOR][/B][/SIZE]
+Aimed skills. Ground telegraphs you dodge. A fully custom UI: Journal, Bag, Calls, Stats, party frames, a damage meter and more. GloamLantern is built to feel like an action RPG that happens to run inside Warcraft III.
+
+[SIZE=5][B][COLOR=#EBC779]You aim. Your trio answers.[/COLOR][/B][/SIZE]
+A boss marks the ground under your feet. Dodge clear, turn, aim your next skill. Press [B]1[/B] and one of your allies jumps in with their signature move. Your other ally is on [B]2[/B]. You drive one hero at a time and decide when the other two join the attack. Combine elements to trigger [B]elemental reactions[/B]. Head out solo with AI allies, or gather up to eight players for co-op.
+
+[CENTER][IMG]https://raw.githubusercontent.com/MadMelo26/gloamlantern/claude/hive-page-images/hive/lair2.jpg[/IMG]
+[I]The glowing ground shows where the next hit lands.[/I][/CENTER]
+
+[SIZE=5][B][COLOR=#EBC779]60 unique heroes. Start with the left-click.[/COLOR][/B][/SIZE]
+Call a new hero and try their basic attack. Each of the [B]60 heroes[/B] has their own left-click and their own resource, so no two feel the same. Build a trio across four roles, [B]Tank, Healer, Support and Damage[/B], then find your favourite combination. Gear comes in role wardrobes with sets and rolls, and every hero has Mastery to grow. Heroes come from in-game Calls and story Contracts, with no real money involved.
+[I]Coming soon: skill trees, for even more ways to build.[/I]
+
+[CENTER][IMG]https://raw.githubusercontent.com/MadMelo26/gloamlantern/claude/hive-page-images/hive/heroes.jpg[/IMG][/CENTER]
+
+[SIZE=5][B][COLOR=#EBC779]Read the boss. Watch your feet.[/COLOR][/B][/SIZE]
+World bosses fight in phases with big readable telegraphs, and hunts bring them back for loot. Below the world, the [B]Dive[/B] drops you into dungeons with a Job: [B]Slay, Defend, Break, Carry or Hunt[/B]. The Unburied, the Snuffers and the Brood wait on the way down, and at the bottom each boss has a lair of its own.
+
+[CENTER][IMG]https://raw.githubusercontent.com/MadMelo26/gloamlantern/claude/hive-page-images/hive/nest.jpg[/IMG]
+[IMG]https://raw.githubusercontent.com/MadMelo26/gloamlantern/claude/hive-page-images/hive/chapel.jpg[/IMG]
+[IMG]https://raw.githubusercontent.com/MadMelo26/gloamlantern/claude/hive-page-images/hive/nib.jpg[/IMG]
+[IMG]https://raw.githubusercontent.com/MadMelo26/gloamlantern/claude/hive-page-images/hive/belfry.jpg[/IMG]
+[IMG]https://raw.githubusercontent.com/MadMelo26/gloamlantern/claude/hive-page-images/hive/dive.jpg[/IMG]
+[IMG]https://raw.githubusercontent.com/MadMelo26/gloamlantern/claude/hive-page-images/hive/bonehouse.jpg[/IMG]
+[IMG]https://raw.githubusercontent.com/MadMelo26/gloamlantern/claude/hive-page-images/hive/hunt.jpg[/IMG][/CENTER]
+
+[HR][/HR]
+
+[SIZE=5][B][COLOR=#EBC779]Nine hundred winters is a long time to owe a debt[/COLOR][/B][/SIZE]
+Nine hundred winters ago, the land borrowed a star's fire and promised to carry it home. Nobody did. Now the Gloam is rolling over the roads, towns are dimming, and something that has waited a very long time has come to collect. You carry a lantern. Who lit it, and what is it owed?
+
+[SIZE=5][B][COLOR=#EBC779]Light your first Wayfire[/COLOR][/B][/SIZE]
+Download the map, place it in your Warcraft III Maps folder and host a Custom Game. [B]Reforged DE is recommended[/B] (in SD graphics some models may not show). Progress saves per account.
+
+This is an [B]early public alpha[/B]: parts of it have had little testing, so expect bugs and balance changes. If a boss tell catches you out, we'd love to hear what you saw just before it hit.
+
+[CENTER][B]Use the Download button on this page to play.[/B]
+[SIZE=4][B][URL=https://discord.gg/k5d9TCCxt]Join the GloamLantern Discord[/URL][/B][/SIZE]
+Find a party, compare trios, browse the hero codex or report a bug.
+
+[I]Created by MadMelo.[/I][/CENTER]
