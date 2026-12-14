@@ -38,6 +38,17 @@ Calls, Bag, Heroes, Party, Journal, Crafts, Stats and a world map, all hand-buil
 [CENTER][IMG]https://raw.githubusercontent.com/MadMelo26/gloamlantern/claude/hive-page-images/hive/ui_calls.jpg[/IMG]
 [IMG]https://raw.githubusercontent.com/MadMelo26/gloamlantern/claude/hive-page-images/hive/ui_stats.jpg[/IMG][/CENTER]
 
+[SIZE=5][B][COLOR=#EBC779]A living world, not just a dungeon list[/COLOR][/B][/SIZE]
+[LIST]
+[*][B]Crafting recipes[/B] that promote gear from Rare to Epic to Legendary, plus Re-fit.
+[*][B]The Wayfire Exchange[/B]: a player market at town traders, with a trade window between players.
+[*][B]Duels and a town arena[/B] with a saved rating.
+[*][B]Contested fields and town bounties[/B], with a Lantern Clash banner for the region.
+[*][B]Lobby vote[/B] for difficulty and Peaceful or Contested play.
+[*][B]Quests that move[/B]: escort, timed, follow and use quests, 11 puzzles, and the Night Shift.
+[*]Shared loot cards for helpers, signed saves with backups, and players visible on the world map.
+[/LIST]
+
 [SIZE=5][B][COLOR=#EBC779]Read the boss. Watch your feet.[/COLOR][/B][/SIZE]
 World bosses fight in phases with big readable telegraphs, and hunts bring them back for loot. Below the world, the [B]Dive[/B] drops you into dungeons with a Job: [B]Slay, Defend, Break, Carry or Hunt[/B]. The Unburied, the Snuffers and the Brood wait on the way down, and at the bottom each boss has a lair of its own. Dungeons in this Alpha include the Undercroft Dive, the Rootway and the Sunken Quarry.
 
@@ -57,7 +68,7 @@ Nine hundred winters ago, the land borrowed a star's fire and promised to carry 
 [SIZE=5][B][COLOR=#EBC779]Light your first Wayfire[/COLOR][/B][/SIZE]
 Download the map, place it in your Warcraft III Maps folder and host a Custom Game. [B]Reforged DE is recommended[/B] (in SD graphics some models may not show). Progress saves per account.
 
-This is [B]GloamLantern Alpha 0.16.194[/B], an early public alpha: parts of it have had little testing, so expect bugs and balance changes. If a boss tell catches you out, we'd love to hear what you saw just before it hit.
+This is [B]GloamLantern Alpha 0.16.196[/B], an early public alpha. It was checked by automated tests but has not been played through by many people yet: parts of it have had little testing, so expect bugs and balance changes. If a boss tell catches you out, we'd love to hear what you saw just before it hit.
 
 [CENTER][B]Use the Download button on this page to play.[/B]
 [SIZE=4][B][URL=https://discord.gg/k5d9TCCxt]Join the GloamLantern Discord[/URL][/B][/SIZE]
