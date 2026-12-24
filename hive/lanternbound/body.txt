@@ -1,67 +1,62 @@
 [CENTER][IMG]https://raw.githubusercontent.com/MadMelo26/gloamlantern/claude/project-thread-jegfwh/hive/lanternbound/01_title.jpg[/IMG]
 
-[SIZE=6][B][COLOR=#EBC779]GloamLantern is being rebuilt. From the ground up.[/COLOR][/B][/SIZE]
-[SIZE=4][B]GloamLantern: Lanternbound[/B] • a free co-op action RPG for Warcraft III[/SIZE]
-[I]1–8 players • Work in progress • No release date yet[/I]
+[SIZE=5][B][COLOR=#EBC779]GloamLantern: Lanternbound[/COLOR][/B][/SIZE]
+A free co-op RPG map for Warcraft III, 1 to 8 players. Still being made, no release date yet.
 
-[B][URL='https://discord.gg/SduThrRJw9']Watch the teaser and follow along on Discord[/URL][/B][/CENTER]
+[B][URL='https://discord.gg/SduThrRJw9']The teaser is on my Discord[/URL][/B][/CENTER]
 
-[HR][/HR]
+Hey, I'm Melo. I'm making this map on my own.
 
-[SIZE=5][B][COLOR=#EBC779]Six open floors[/COLOR][/B][/SIZE]
-You start in a town in the south. The boss is far in the north. Everything in between would like a word with you. There are no walls to stop you going too far too early, only the things that live there.
+I wanted a WC3 map that doesn't play like a WC3 map. So you aim your skills, you dodge, and you swap between three heroes in the middle of a fight. A lot of it comes from things I love: the dungeons and classes in WoW, swapping heroes and building a team in Genshin, and climbing floor by floor like in Sword Art Online.
+
+There was an Alpha before this. I'm now rebuilding the whole game, and everything below is from the new version.
+
+[SIZE=5][B][COLOR=#EBC779]The floors[/COLOR][/B][/SIZE]
+There will be six. You start in a town in the south and the floor boss is far up north. I don't want walls telling you where to go, so you can walk north at level 1 if you want to. You'll probably die. If you ever wandered into Duskwood too early, it's that feeling.
 
 [CENTER][IMG]https://raw.githubusercontent.com/MadMelo26/gloamlantern/claude/project-thread-jegfwh/hive/lanternbound/02_mirewood_tide.jpg[/IMG]
-[I]Mirewood. The dam opens every six minutes, and the whole floor floods.[/I]
+[I]Mirewood, Floor 2. Every six minutes the dam opens and a lot of the floor floods. When you see the wave, run.[/I]
 
 [IMG]https://raw.githubusercontent.com/MadMelo26/gloamlantern/claude/project-thread-jegfwh/hive/lanternbound/03_greyhollow.jpg[/IMG]
-[I]Greyhollow Crags. Violet light lifts you up, and the ledges are there to be jumped off.[/I][/CENTER]
+[I]Greyhollow Crags, Floor 3. The purple light carries you up, and you can jump off pretty much any ledge.[/I][/CENTER]
 
-[SIZE=5][B][COLOR=#EBC779]37 Warcraft heroes, remade[/COLOR][/B][/SIZE]
-You know the faces. You don't know the kits. Each hero is a new action class with one clear plan, and you bring up to three of them.
+[SIZE=5][B][COLOR=#EBC779]The heroes[/COLOR][/B][/SIZE]
+37 of them so far. I took nearly every Warcraft hero and turned them into an action class, and I want each one to play differently. You bring up to three.
 
 [CENTER][IMG]https://raw.githubusercontent.com/MadMelo26/gloamlantern/claude/project-thread-jegfwh/hive/lanternbound/04_fire_mage.jpg[/IMG]
-[I]Fire Mage. Two crits in a row and the next Pyroblast leaves at once.[/I]
+[I]Fire Mage. Crit twice in a row and your next Pyroblast is instant.[/I]
 
 [IMG]https://raw.githubusercontent.com/MadMelo26/gloamlantern/claude/project-thread-jegfwh/hive/lanternbound/05_mirrorblade.jpg[/IMG]
-[I]Mirrorblade. Every third cut leaves a copy behind. Then they all burst.[/I]
+[I]Mirrorblade. Every third hit leaves a copy behind, then you blow them all up.[/I]
 
 [IMG]https://raw.githubusercontent.com/MadMelo26/gloamlantern/claude/project-thread-jegfwh/hive/lanternbound/06_ravager.jpg[/IMG]
-[I]Ravager. One great sword, until he is angry enough to split it in two.[/I][/CENTER]
+[I]Ravager. Starts with one big sword. When he gets angry enough he splits it in two.[/I][/CENTER]
 
-[SIZE=5][B][COLOR=#EBC779]Leap, ride, sail[/COLOR][/B][/SIZE]
-[LIST]
-[*][B]Leap[/B] off a cliff and land in the middle of a fight.
-[*][B]Ride[/B] the bell wires from tower to tower, and let go wherever you like.
-[*][B]Sail[/B] your own boat. Call it from any beach.
-[*][B]Light[/B] the fire bowls and push the night back.
-[/LIST]
+[SIZE=5][B][COLOR=#EBC779]Getting around[/COLOR][/B][/SIZE]
+You can leap off a cliff and land in the middle of a fight. You can ride wires between towers and let go whenever you like. You also get a boat that you can call from any beach. At night it gets dark, so light the fire bowls on your way.
+
 [CENTER][IMG]https://raw.githubusercontent.com/MadMelo26/gloamlantern/claude/project-thread-jegfwh/hive/lanternbound/07_leap.jpg[/IMG]
-[I]Leaping was the easy part.[/I][/CENTER]
+[I]Jumping in. Getting back out is your problem.[/I][/CENTER]
 
-[SIZE=5][B][COLOR=#EBC779]Bosses with one good idea each[/COLOR][/B][/SIZE]
-Old Tonnage fights you on a giant set of scales. He jumps on one end. If you stand on the other, up you go, and you come down on his head.
+[SIZE=5][B][COLOR=#EBC779]The bosses[/COLOR][/B][/SIZE]
+This is Old Tonnage. He's an ogre and he fights you on a giant set of scales. He jumps on one end, and if you're standing on the other end you go flying and land on his head. I still can't believe how well it works.
 
-[CENTER][IMG]https://raw.githubusercontent.com/MadMelo26/gloamlantern/claude/project-thread-jegfwh/hive/lanternbound/08_old_tonnage.jpg[/IMG]
-[I]Right on the head.[/I][/CENTER]
+[CENTER][IMG]https://raw.githubusercontent.com/MadMelo26/gloamlantern/claude/project-thread-jegfwh/hive/lanternbound/08_old_tonnage.jpg[/IMG][/CENTER]
 
-[SIZE=5][B][COLOR=#EBC779]What is done, and what is not[/COLOR][/B][/SIZE]
-[LIST]
-[*][B]Built and being tested:[/B] the land of Floors 1 to 3, the heroes, their fights and bosses, and the leaping, sailing and wire riding.
-[*][B]Next:[/B] the land of Floor 4.
-[*][B]Designed, not built yet:[/B] Floors 5 and 6.
-[*][B]Graphics:[/B] built for Classic (SD) first.
-[/LIST]
-There is no release date yet. Names, numbers and looks can still change.
+[SIZE=5][B][COLOR=#EBC779]Where it's at[/COLOR][/B][/SIZE]
+Floors 1 to 3 are built and I'm testing them now, along with the heroes and bosses. I'm building Floors 4, 5 and 6 at the moment. I'm building it for Classic (SD) graphics first.
 
-[SIZE=5][B][COLOR=#EBC779]Play the old Alpha today[/COLOR][/B][/SIZE]
-The Download button gives you [B]GloamLantern Alpha 0.16.350[/B], the game from before the rebuild. It is a different, older game with its own heroes and world. It is free and still playable. Put the map in your Warcraft III Maps folder and host a Custom Game. Reforged graphics are best for this old version, because some of its models may not show in SD.
+I can't give you a date, and things will still change.
+
+[SIZE=5][B][COLOR=#EBC779]You can still play the old Alpha[/COLOR][/B][/SIZE]
+The download on this page is Alpha 0.16.350, from before the rebuild. It's an older, different game with its own heroes and world, but it's free and it still works. Put it in your Warcraft III Maps folder and host a custom game. Use Reforged graphics for this one, because some of the models don't show up in SD.
 
 [HR][/HR]
 
-[CENTER][SIZE=4][B][URL='https://discord.gg/SduThrRJw9']Join the GloamLantern Discord[/URL][/B][/SIZE]
-Pick your first hero, share an idea or find a party for the Alpha.
+[CENTER][B][URL='https://discord.gg/SduThrRJw9']Come say hi on Discord[/URL][/B]
+Tell me which hero you'd play first, send me ideas, or find people to play the Alpha with.
 
-[I]Created by MadMelo. Thank you to the Alpha testers: NeonSatyr, Niksonye, SWISH and LordGreaves.[/I]
-[SIZE=2]Pictures are early footage from test maps and film renders of the real game code.
+Thanks to NeonSatyr, Niksonye, SWISH and LordGreaves for testing the Alpha.
+
+[SIZE=2]The pictures are early and come from test maps and film renders of the real game code.
 Ravager model by Moy, Ustanak and Lumi, animations by Direfury. Warcraft III belongs to Blizzard Entertainment.[/SIZE][/CENTER]
