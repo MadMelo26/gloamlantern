@@ -5,7 +5,7 @@ A co-op action RPG map for **Warcraft III: Reforged**, 1 to 8 players. Six open 
 ![Lanternbound](https://raw.githubusercontent.com/MadMelo26/gloamlantern/claude/project-thread-3hm8xj/hive/lanternbound/01_title_loading_screen.jpg)
 
 ## Download
-**[Lanternbound 0.62](https://github.com/MadMelo26/gloamlantern/releases/tag/lanternbound-0-62)** (151 MB). It's a big map made by one person, so tell me when something breaks.
+**[Lanternbound 0.62.1](https://github.com/MadMelo26/gloamlantern/releases/tag/lanternbound-0-62-1)** (151 MB). It's a big map made by one person, so tell me when something breaks.
 
 1. Put the `.w3x` file in `Documents\Warcraft III\Maps\Download`. Keep the name exactly as it is.
 2. Restart Warcraft III.
