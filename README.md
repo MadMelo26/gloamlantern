@@ -2,7 +2,7 @@
 
 A co-op action RPG map for **Warcraft III: Reforged**, 1 to 8 players. Six open floors, 40 heroes, and you bring up to three.
 
-![Four of the six lands](https://raw.githubusercontent.com/MadMelo26/gloamlantern/claude/project-thread-3hm8xj/hive/lanternbound/09_banner.jpg)
+![Lanternbound](https://raw.githubusercontent.com/MadMelo26/gloamlantern/claude/project-thread-3hm8xj/hive/lanternbound/01_title_loading_screen.jpg)
 
 ## Download
 **[Lanternbound 0.62](https://github.com/MadMelo26/gloamlantern/releases/tag/lanternbound-0-62)** (151 MB). It's a big map made by one person, so tell me when something breaks.
